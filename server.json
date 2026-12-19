@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.customergpt/customergpt",
+  "title": "CustomerGPT",
+  "description": "Build AI support chatbots from your website; review their conversations, leads and analytics.",
+  "version": "1.0.0",
+  "websiteUrl": "https://customergpt.ai",
+  "repository": {
+    "url": "https://github.com/Xursand7777/customergpt-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/Xursand7777/customergpt-claude-plugin/4c92f9aeea3864085a974b50dc87593cf9d63850/plugins/customergpt/.claude-plugin/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.customergpt.ai/api/mcp"
+    }
+  ]
+}
