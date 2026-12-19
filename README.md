@@ -2,6 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/@customergpt/mcp.svg)](https://www.npmjs.com/package/@customergpt/mcp)
 [![License: MIT](https://img.shields.io/npm/l/@customergpt/mcp.svg)](https://github.com/Xursand7777/customergpt-mcp/blob/main/LICENSE)
+[![mcptry](https://mcptry.com/badge/ai.customergpt/customergpt)](https://mcptry.com/servers/ai.customergpt/customergpt)
 
 Connect AI assistants to **[CustomerGPT](https://customergpt.ai)** over the [Model Context Protocol](https://modelcontextprotocol.io). Let Claude, ChatGPT, Cursor or VS Code create support bots, train them on your website, read conversations and leads, and get the install snippet.
 
